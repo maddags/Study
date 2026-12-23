@@ -16,8 +16,26 @@ __pycache__/
 # .idea폴더
 .idea
 
+# 가상환경 및 pyenv 로컬 설정
+.venv/
+venv/
+.python-version
+
+# API 키 등 비밀 설정 (.env.example 템플릿은 커밋)
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+
 # 데이터파일 및 로그파일
+data/
 *.log
 *.csv
 *.parquet
 
+# 벡터 DB(Chroma) 저장 폴더
+vectorstores/
+rag_db/
+
+# MS Office 문서를 열 때 생기는 잠금 파일
+~$*
