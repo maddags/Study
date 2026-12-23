@@ -1,0 +1,13 @@
+# llm/ 코드가 쓰는 패키지 (버전은 venv_llm 가상환경 기준)
+chromadb==0.6.3
+langchain==0.3.24
+langchain-anthropic==0.3.12
+langchain-chroma==0.2.3
+langchain-community==0.3.22
+langchain-core==0.3.55
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.8
+langgraph==0.3.31
+pypdf==5.4.0
+python-dotenv==1.1.0
+streamlit==1.44.1
